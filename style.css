@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background: #e3f2fd;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px;
+}
+
+.weather-box {
+    margin-top: 20px;
+    display: none;
+}
+
+.error {
+    color: red;
+}
